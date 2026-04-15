@@ -1,4 +1,4 @@
-# game-state_prediction
+# Halftime
 
 This is my local NBA props project for forecasting both:
 

@@ -8,3 +8,5 @@ data/raw/*.csv
 data/processed/*.csv
 outputs/*.csv
 outputs/*.json
+outputs/*.csv
+outputs/*.json
